@@ -8,7 +8,7 @@ Sarswatikhel, Bhaktapur, Nepal
 [![Email](https://img.shields.io/badge/Email-sushilbohara0001%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sushilbohara0001@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B977%209808207352-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/9779808207352)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sushil%20Bohara-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushil-bohara-010844297/)
-[![GitHub](https://img.shields.io/badge/Portfolio-sushil--bohara.github.io-181717?style=flat-square&logo=github&logoColor=white)]([https://sushil-bohara.github.io/](https://sushil-bohara.github.io/sushil-portfolio/))
+[![GitHub](https://img.shields.io/badge/Portfolio-sushil--bohara.github.io%2Fsushil--portfolio-181717?style=flat-square&logo=github&logoColor=white)](https://sushil-bohara.github.io/sushil-portfolio/)
 
 </div>
 
